@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CarePlus Hospital | Feedback</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-brand">
+        <div class="nav-brand-icon">🏥</div>
+        CarePlus Hospital
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="departments.html">Departments</a></li>
+        <li><a href="doctors.html">Doctors</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="registration.html">Registration</a></li>
+        <li><a href="appointments.html">Appointments</a></li>
+        <li><a href="feedback.html" class="active">Feedback</a></li>
+        <li><a href="future.html">Future</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="mobile-menu">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="departments.html">Departments</a></li>
+      <li><a href="doctors.html">Doctors</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="registration.html">Registration</a></li>
+      <li><a href="appointments.html">Appointments</a></li>
+      <li><a href="feedback.html" class="active">Feedback</a></li>
+      <li><a href="future.html">Future</a></li>
+    </ul>
+  </div>
+
+  <div class="container">
+    <div class="page-header">
+      <h1>Patient Feedback</h1>
+      <p>We value your experience with us</p>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h2>Share Your Feedback</h2>
+        <form id="feedbackForm">
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" class="form-control" name="feedbackName" placeholder="Enter your name" required>
+            <span class="error-text">This field is required</span>
+          </div>
+          <div class="form-group">
+            <label>Rating</label>
+            <select class="form-control" name="feedbackRating" required>
+              <option value="">Select Rating</option>
+              <option value="5">5 Stars - Excellent</option>
+              <option value="4">4 Stars - Good</option>
+              <option value="3">3 Stars - Average</option>
+              <option value="2">2 Stars - Fair</option>
+              <option value="1">1 Star - Poor</option>
+            </select>
+            <span class="error-text">Please select a rating</span>
+          </div>
+          <div class="form-group">
+            <label>Your Comments</label>
+            <textarea class="form-control" name="feedbackComment" placeholder="Tell us about your experience..." required></textarea>
+            <span class="error-text">This field is required</span>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">Submit Feedback</button>
+        </form>
+      </div>
+
+      <div class="card">
+        <h2>Patient Reviews</h2>
+        <div id="feedbackList"></div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="footer-brand-icon">🏥</div>
+        CarePlus Hospital
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="departments.html">Departments</a></li>
+        <li><a href="doctors.html">Doctors</a></li>
+        <li><a href="services.html">Services</a></li>
+      </div>
+      <div class="footer-links">
+        <h4>Patient Services</h4>
+        <li><a href="registration.html">Patient Registration</a></li>
+        <li><a href="appointments.html">Book Appointment</a></li>
+        <li><a href="feedback.html">Send Feedback</a></li>
+        <li><a href="future.html">Future Improvements</a></li>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <p>📞 +1 (555) 123-4567</p>
+        <p>📧 info@careplushospital.com</p>
+        <p>📍 123 Health Avenue, Medical District</p>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 CarePlus Hospital. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CarePlus Hospital | Doctors</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-brand">
+        <div class="nav-brand-icon">🏥</div>
+        CarePlus Hospital
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="departments.html">Departments</a></li>
+        <li><a href="doctors.html" class="active">Doctors</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="registration.html">Registration</a></li>
+        <li><a href="appointments.html">Appointments</a></li>
+        <li><a href="feedback.html">Feedback</a></li>
+        <li><a href="future.html">Future</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="mobile-menu">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="departments.html">Departments</a></li>
+      <li><a href="doctors.html" class="active">Doctors</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="registration.html">Registration</a></li>
+      <li><a href="appointments.html">Appointments</a></li>
+      <li><a href="feedback.html">Feedback</a></li>
+      <li><a href="future.html">Future</a></li>
+    </ul>
+  </div>
+
+  <div class="container">
+    <div class="page-header">
+      <h1>Our Doctors</h1>
+      <p>Meet our expert medical team</p>
+    </div>
+
+    <div class="filter-section">
+      <label class="filter-label">Filter by Department:</label>
+      <select id="departmentFilter" class="form-control" style="width:auto;max-width:250px;padding:0.5rem;">
+        <option value="all">All Departments</option>
+        <option value="General Medicine">General Medicine</option>
+        <option value="Cardiology">Cardiology</option>
+        <option value="Pediatrics">Pediatrics</option>
+        <option value="Orthopedics">Orthopedics</option>
+      </select>
+    </div>
+
+    <div class="grid-3">
+      <div id="doctorsGrid"></div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="footer-brand-icon">🏥</div>
+        CarePlus Hospital
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="departments.html">Departments</a></li>
+        <li><a href="doctors.html">Doctors</a></li>
+        <li><a href="services.html">Services</a></li>
+      </div>
+      <div class="footer-links">
+        <h4>Patient Services</h4>
+        <li><a href="registration.html">Patient Registration</a></li>
+        <li><a href="appointments.html">Book Appointment</a></li>
+        <li><a href="feedback.html">Send Feedback</a></li>
+        <li><a href="future.html">Future Improvements</a></li>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <p>📞 +1 (555) 123-4567</p>
+        <p>📧 info@careplushospital.com</p>
+        <p>📍 123 Health Avenue, Medical District</p>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 CarePlus Hospital. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CarePlus Hospital | Appointments</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-brand">
+        <div class="nav-brand-icon">🏥</div>
+        CarePlus Hospital
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="departments.html">Departments</a></li>
+        <li><a href="doctors.html">Doctors</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="registration.html">Registration</a></li>
+        <li><a href="appointments.html" class="active">Appointments</a></li>
+        <li><a href="feedback.html">Feedback</a></li>
+        <li><a href="future.html">Future</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="mobile-menu">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="departments.html">Departments</a></li>
+      <li><a href="doctors.html">Doctors</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="registration.html">Registration</a></li>
+      <li><a href="appointments.html" class="active">Appointments</a></li>
+      <li><a href="feedback.html">Feedback</a></li>
+      <li><a href="future.html">Future</a></li>
+    </ul>
+  </div>
+
+  <div class="container">
+    <div class="page-header">
+      <h1>Appointments</h1>
+      <p>Book and manage your appointments</p>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h2>Book Appointment</h2>
+        <form id="appointmentForm">
+          <div class="form-group">
+            <label>Patient Name</label>
+            <input type="text" class="form-control" name="patientName" placeholder="Enter patient name" required>
+            <span class="error-text">This field is required</span>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Age</label>
+              <input type="number" class="form-control" name="patientAge" min="1" max="120" placeholder="Age" required>
+              <span class="error-text">Please enter a valid age</span>
+            </div>
+            <div class="form-group">
+              <label>Phone Number</label>
+              <input type="tel" class="form-control" name="patientPhone" placeholder="Enter phone number" required>
+              <span class="error-text">This field is required</span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Department</label>
+            <select class="form-control" name="appointmentDepartment" required>
+              <option value="">Select Department</option>
+              <option value="General Medicine">General Medicine</option>
+              <option value="Cardiology">Cardiology</option>
+              <option value="Pediatrics">Pediatrics</option>
+              <option value="Orthopedics">Orthopedics</option>
+            </select>
+            <span class="error-text">Please select a department</span>
+          </div>
+          <div class="form-group">
+            <label>Doctor</label>
+            <select class="form-control" name="appointmentDoctor" required>
+              <option value="">Select a doctor</option>
+              <option data-department="General Medicine" value="Dr. Sarah Wilson">Dr. Sarah Wilson (General Medicine)</option>
+              <option data-department="Cardiology" value="Dr. Michael Chen">Dr. Michael Chen (Cardiology)</option>
+              <option data-department="Pediatrics" value="Dr. Emily Rodriguez">Dr. Emily Rodriguez (Pediatrics)</option>
+              <option data-department="Orthopedics" value="Dr. James Thompson">Dr. James Thompson (Orthopedics)</option>
+              <option data-department="General Medicine" value="Dr. Lisa Patel">Dr. Lisa Patel (General Medicine)</option>
+              <option data-department="Cardiology" value="Dr. Robert Kim">Dr. Robert Kim (Cardiology)</option>
+            </select>
+            <span class="error-text">Please select a doctor</span>
+          </div>
+          <div class="form-group">
+            <label>Appointment Date</label>
+            <input type="date" class="form-control" name="appointmentDate" required>
+            <span class="error-text">Please select a date</span>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">Book Appointment</button>
+        </form>
+      </div>
+
+      <div class="card">
+        <h2>Manage Appointments</h2>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Patient</th>
+                <th>Department</th>
+                <th>Doctor</th>
+                <th>Date</th>
+                <th>Status</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="appointmentsTable"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="confirmationPopup" class="confirmation-popup">
+    <div class="confirmation-card">
+      <div class="confirmation-icon">✓</div>
+      <h2>Appointment Booked!</h2>
+      <p>Your appointment has been successfully scheduled.</p>
+      <div class="confirmation-detail" id="confirmationDetails"></div>
+      <button class="btn btn-primary" style="width:100%;" id="closePopup">Close</button>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="footer-brand-icon">🏥</div>
+        CarePlus Hospital
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="departments.html">Departments</a></li>
+        <li><a href="doctors.html">Doctors</a></li>
+        <li><a href="services.html">Services</a></li>
+      </div>
+      <div class="footer-links">
+        <h4>Patient Services</h4>
+        <li><a href="registration.html">Patient Registration</a></li>
+        <li><a href="appointments.html">Book Appointment</a></li>
+        <li><a href="feedback.html">Send Feedback</a></li>
+        <li><a href="future.html">Future Improvements</a></li>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <p>📞 +1 (555) 123-4567</p>
+        <p>📧 info@careplushospital.com</p>
+        <p>📍 123 Health Avenue, Medical District</p>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 CarePlus Hospital. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
